@@ -21,20 +21,32 @@ A hands-on learning repository for Modern Java — covering features introduced 
 ## Structure
 
 ```
-src/
-  main/java/
-    lambdas/          - Lambda expressions & functional interfaces
-    streams/          - Streams API
-    optional/         - Optional usage patterns
-    datetime/         - Modern date/time
-    records/          - Records (Java 16+)
-    sealed/           - Sealed classes (Java 17+)
-    patterns/         - Pattern matching (Java 16-21)
-    textblocks/       - Text blocks (Java 15+)
-    virtualthreads/   - Virtual threads & structured concurrency (Java 21+)
+src/main/java/com/modernJava/
+├── lambdas/            - LambdaExamples.java         — Function, Predicate, Consumer, Supplier
+├── streams/            - StreamExamples.java          — map, filter, groupingBy, flatMap
+├── records/            - RecordBasics.java            — fields, accessors, equals, toString
+│                         RecordConstructors.java      — canonical, compact, custom constructors
+│                         RecordPatterns.java          — deconstruction in switch (Java 21)
+│                         RecordWithInterfaces.java    — Comparable, sealed Result type
+├── sealed/             - SealedExamples.java          — sealed interfaces + pattern switch
+├── patterns/           - PatternMatchingExamples.java — instanceof & switch patterns, guards
+├── virtualthreads/     - VirtualThreadExamples.java   — Loom, StructuredTaskScope
+└── practice/           ← PRACTICE EXERCISES (implement the TODOs)
+    ├── records/        - RecordsPractice.java         — 6 exercises
+    ├── streams/        - StreamsPractice.java         — 7 exercises
+    ├── lambdas/        - LambdasPractice.java         — 6 exercises
+    ├── patterns/       - PatternsPractice.java        — 4 exercises
+    └── sealed/         - SealedPractice.java          — 3 exercises
 ```
+
+## How to use the practice folder
+
+1. Open a file in `practice/`
+2. Read the exercise description in the comments
+3. Implement the `TODO` sections
+4. Uncomment the corresponding block in `main()` and run to verify
 
 ## Requirements
 
 - Java 21+
-- Maven or Gradle (examples use Maven)
+- Maven (`mvn compile` / `mvn exec:java -Dexec.mainClass=com.modernJava.practice.records.RecordsPractice`)
